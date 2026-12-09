@@ -9,7 +9,7 @@ s00_6.wav,s00,F,representative,6,six
 s00_7.wav,s00,F,representative,7,seven
 s00_8.wav,s00,F,representative,8,eight
 s00_9.wav,s00,F,representative,9,nine
-s00_word_again.wav,s00,F,representative,again,again
+s00_word_pattern.wav,s00,F,representative,pattern,pattern
 s01_0.wav,s01,M,train,0,zero
 s01_1.wav,s01,M,train,1,one
 s01_2.wav,s01,M,train,2,two
@@ -20,7 +20,7 @@ s01_6.wav,s01,M,train,6,six
 s01_7.wav,s01,M,train,7,seven
 s01_8.wav,s01,M,train,8,eight
 s01_9.wav,s01,M,train,9,nine
-s01_word_white.wav,s01,M,train,white,white
+s01_word_something.wav,s01,M,train,something,something
 s02_0.wav,s02,M,train,0,zero
 s02_1.wav,s02,M,train,1,one
 s02_2.wav,s02,M,train,2,two
@@ -31,7 +31,7 @@ s02_6.wav,s02,M,train,6,six
 s02_7.wav,s02,M,train,7,seven
 s02_8.wav,s02,M,train,8,eight
 s02_9.wav,s02,M,train,9,nine
-s02_word_place.wav,s02,M,train,place,place
+s02_word_efficient.wav,s02,M,train,efficient,efficient
 s03_0.wav,s03,F,train,0,zero
 s03_1.wav,s03,F,train,1,one
 s03_2.wav,s03,F,train,2,two
@@ -42,7 +42,7 @@ s03_6.wav,s03,F,train,6,six
 s03_7.wav,s03,F,train,7,seven
 s03_8.wav,s03,F,train,8,eight
 s03_9.wav,s03,F,train,9,nine
-s03_word_please.wav,s03,F,train,please,please
+s03_word_ready.wav,s03,F,train,ready,ready
 s04_0.wav,s04,F,train,0,zero
 s04_1.wav,s04,F,train,1,one
 s04_2.wav,s04,F,train,2,two
@@ -53,7 +53,7 @@ s04_6.wav,s04,F,train,6,six
 s04_7.wav,s04,F,train,7,seven
 s04_8.wav,s04,F,train,8,eight
 s04_9.wav,s04,F,train,9,nine
-s04_word_green.wav,s04,F,train,green,green
+s04_word_pronunciation.wav,s04,F,train,pronunciation,pronunciation
 s05_0.wav,s05,M,eval,0,zero
 s05_1.wav,s05,M,eval,1,one
 s05_2.wav,s05,M,eval,2,two
@@ -64,7 +64,7 @@ s05_6.wav,s05,M,eval,6,six
 s05_7.wav,s05,M,eval,7,seven
 s05_8.wav,s05,M,eval,8,eight
 s05_9.wav,s05,M,eval,9,nine
-s05_word_red.wav,s05,M,eval,red,red
+s05_word_perfect.wav,s05,M,eval,perfect,perfect
 s06_0.wav,s06,F,eval,0,zero
 s06_1.wav,s06,F,eval,1,one
 s06_2.wav,s06,F,eval,2,two
@@ -75,7 +75,7 @@ s06_6.wav,s06,F,eval,6,six
 s06_7.wav,s06,F,eval,7,seven
 s06_8.wav,s06,F,eval,8,eight
 s06_9.wav,s06,F,eval,9,nine
-s06_word_soon.wav,s06,F,eval,soon,soon
+s06_word_excellent.wav,s06,F,eval,excellent,excellent
 s07_0.wav,s07,M,eval,0,zero
 s07_1.wav,s07,M,eval,1,one
 s07_2.wav,s07,M,eval,2,two
@@ -86,7 +86,7 @@ s07_6.wav,s07,M,eval,6,six
 s07_7.wav,s07,M,eval,7,seven
 s07_8.wav,s07,M,eval,8,eight
 s07_9.wav,s07,M,eval,9,nine
-s07_word_bin.wav,s07,M,eval,bin,bin
+s07_word_quickly.wav,s07,M,eval,quickly,quickly
 s08_0.wav,s08,F,eval,0,zero
 s08_1.wav,s08,F,eval,1,one
 s08_2.wav,s08,F,eval,2,two
@@ -97,4 +97,4 @@ s08_6.wav,s08,F,eval,6,six
 s08_7.wav,s08,F,eval,7,seven
 s08_8.wav,s08,F,eval,8,eight
 s08_9.wav,s08,F,eval,9,nine
-s08_word_blue.wav,s08,F,eval,blue,blue
+s08_word_number.wav,s08,F,eval,number,number
